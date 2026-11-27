@@ -19,6 +19,7 @@
   <!-- ========== Admin: Modifications ========== -->
   <xed:modify ref="admin.fields">
     <xed:include ref="pharmrxiv.ddc.repeat" after="sdnb.repeat" />
+    <xed:remove ref="related.item.other.search.of.all.items" />
   </xed:modify>
 
   <!-- ========== Genre: New ========== -->
