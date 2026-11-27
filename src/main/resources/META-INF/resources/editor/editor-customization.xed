@@ -89,7 +89,8 @@
     <xed:repeat xpath="mods:classification[@authority='sdnb'][@displayLabel='sdnb']" min="1" max="10" method="build">
       <div class="form-group row {$xed-validation-marker}">
         <label class="col-md-3 col-form-label text-right">
-          <xed:output i18n="pharmrxiv.editor.sdnb" />
+          <xed:output i18n="editor.search.mir.sdnb" />
+          :
         </label>
         <div class="col-md-6">
           <select class="form-control form-control-inline mir-form__js-select--large">
