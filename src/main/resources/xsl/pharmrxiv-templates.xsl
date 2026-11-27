@@ -14,7 +14,7 @@
       <div class="input-group w-100">
         <input
           name="condQuery"
-          placeholder="{mcri18n:translate('project.index_search.placeholder.default')}"
+          placeholder="{mcri18n:translate('pharmrxiv.index.search.placeholder.default')}"
           class="form-control search-query"
           id="project-searchInput"
           type="text" />
@@ -36,7 +36,7 @@
       enctype="multipart/form-data">
       <div class="form-group">
         <label for="inputMessage">
-          <xsl:value-of select="mcri18n:translate('project.contact_form.message')" />
+          <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.message')" />
         </label>
         <textarea
           id="inputMessage"
@@ -48,7 +48,7 @@
       </div>
       <div class="form-group">
         <label for="inputEmail">
-          <xsl:value-of select="mcri18n:translate('project.contact_form.email')" />
+          <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.email')" />
         </label>
         <input
           type="email"
@@ -59,7 +59,7 @@
       </div>
       <div class="form-group">
         <label for="inputName">
-          <xsl:value-of select="mcri18n:translate('project.contact_form.name')" />
+          <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.name')" />
         </label>
         <input
           type="text"
@@ -70,7 +70,7 @@
       <div class="form-row">
         <div class="col-md">
           <label for="captcha-input">
-            <xsl:value-of select="mcri18n:translate('project.contact_form.captcha')" />
+            <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.captcha')" />
           </label>
           <div class="d-flex align-items-center">
             <img
@@ -107,7 +107,7 @@
         </div>
       </div>
       <button id="save" class="btn btn-info" type="submit">
-        <xsl:value-of select="mcri18n:translate('project.contact_form.submit')" />
+        <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.submit')" />
       </button>
     </form>
     <script>

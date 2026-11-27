@@ -14,8 +14,8 @@
       <a
         id="project_logo_box"
         class="hidden-xs"
-        href="{mcri18n:translate('project.href.goToMainSite')}"
-        title="{mcri18n:translate('project.title.goToMainSite')}">
+        href="{mcri18n:translate('pharmrxiv.href.goToMainSite')}"
+        title="{mcri18n:translate('pharmrxiv.title.goToMainSite')}">
         <img
           src="{$WebApplicationBaseURL}images/logo-fid-pharmazie-500.jpg"
           alt="{mcri18n:translate('project.logoFidPharmazie')}" />

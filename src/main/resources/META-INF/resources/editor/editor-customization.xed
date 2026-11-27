@@ -76,7 +76,7 @@
 
         <div class="form-group row {$xed-validation-marker}">
           <label class="col-md-3 col-form-label text-right">
-            <xed:output i18n="editor.mir.sdnb"/>
+            <xed:output i18n="pharmrxiv.editor.sdnb"/>
           </label>
           <div class="col-md-6">
             <select class="form-control form-control-inline mir-form__js-select--large">
@@ -95,7 +95,7 @@
     <xed:repeat xpath="mods:classification[@authority='ddc'][@displayLabel='ddc']" min="1" max="10" method="build">
       <div class="form-group row required {$xed-validation-marker}">
         <label class="col-md-3 col-form-label text-right">
-          <xed:output i18n="editor.search.project.ddc" />
+          <xed:output i18n="pharmrxiv.editor.ddc" />
         </label>
         <div class="col-md-6">
           <xed:bind xpath="." initially="615">
@@ -109,7 +109,7 @@
           </div>
           </xed:bind>
         </div>
-        <mir:help-pmud help-text="{i18n:project.help.ddc}" pmud="true" />
+        <mir:help-pmud help-text="{i18n:pharmrxiv.help.ddc}" pmud="true" />
       </div>
     </xed:repeat>
   </xed:template>

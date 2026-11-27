@@ -20,7 +20,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const input = document.getElementById('project-searchInput');
   if (input) {
     try {
-      const placeholder = await getTranslation(currentLang, 'project.index_search.placeholder');
+      const placeholder = await getTranslation(currentLang, 'pharmrxiv.index.search.placeholder');
       const count = await getDocumentCount();
       input.placeholder = placeholder.replace('{0}', count.toLocaleString('de-DE'));
     } catch {
