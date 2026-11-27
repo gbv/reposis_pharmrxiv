@@ -16,14 +16,13 @@ async function getDocumentCount() {
 }
 
 document.addEventListener('DOMContentLoaded', async () => {
-  document.getElementById('project-searchMainPage')?.addEventListener('submit', ignoreEmptyFieldsOnSubmit);
   const input = document.getElementById('project-searchInput');
   if (input) {
     try {
       const placeholder = await getTranslation(currentLang, 'pharmrxiv.index.search.placeholder');
       const count = await getDocumentCount();
       input.placeholder = placeholder.replace('{0}', count.toLocaleString('de-DE'));
-    } catch {
+    } catch (err) {
       console.error('Error updating search placeholder:', err);
     }
   }
