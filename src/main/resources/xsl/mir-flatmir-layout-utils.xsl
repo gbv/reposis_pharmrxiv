@@ -72,6 +72,19 @@
               id="searchInput"
               type="text"
               aria-label="Search" />
+            <xsl:variable name="initial-cond-query" select="/response/lst[@name='responseHeader']/lst[@name='params']/str[@name='initialCondQuery']" />
+            <input type="hidden" id="initialCondQueryMirFlatmirLayout" name="initialCondQuery">
+              <xsl:attribute name="value">
+                <xsl:choose>
+                  <xsl:when test="$initial-cond-query">
+                    <xsl:value-of select="$initial-cond-query" />
+                  </xsl:when>
+                  <xsl:otherwise>
+                    <xsl:value-of select="'*'" />
+                  </xsl:otherwise>
+                </xsl:choose>
+              </xsl:attribute>
+            </input>
             <xsl:choose>
               <xsl:when test="contains($isSearchAllowedForCurrentUser, 'true')">
                 <input name="owner" type="hidden" value="createdby:*" />
