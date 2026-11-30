@@ -18,7 +18,7 @@
         title="{mcri18n:translate('pharmrxiv.title.goToMainSite')}">
         <img
           src="{$WebApplicationBaseURL}images/logo-fid-pharmazie-500.jpg"
-          alt="{mcri18n:translate('project.logoFidPharmazie')}" />
+          alt="{mcri18n:translate('pharmrxiv.logoFidPharmazie')}" />
       </a>
       <div id="options_nav_box" class="mir-prop-nav">
         <nav>
