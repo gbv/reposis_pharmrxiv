@@ -3,7 +3,7 @@
 [MIR](https://github.com/MyCoRe-Org/mir) plugin with project-specific
 customizations for pharmRxiv, the specialized repository for pharmacy.
 
-Compatible with **MIR 2025.06.x**.
+Compatible with **MIR 2025.12.x**.
 
 ## Installation
 
