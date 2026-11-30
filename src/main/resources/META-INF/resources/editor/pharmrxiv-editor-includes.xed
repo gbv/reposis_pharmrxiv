@@ -3,14 +3,14 @@
 
   <xed:template id="pharmrxiv.ddc.repeat">
     <xed:repeat xpath="mods:classification[@authority='ddc'][@displayLabel='ddc']" min="1" max="10" method="build">
-      <div class="form-group row required {$xed-validation-marker}">
-        <label class="col-md-3 col-form-label text-right">
+      <div class="mir-form-group row required {$xed-validation-marker}">
+        <label class="col-md-3 col-form-label text-end form-label">
           <xed:output i18n="pharmrxiv.editor.ddc" />
         </label>
         <div class="col-md-6">
           <xed:bind xpath="." initially="615">
             <div class="controls">
-              <select class="form-control form-control-inline mir-form__js-select--large">
+              <select class="form-control form-control-inline mir-form__js-select--large form-select">
                 <option value="615">
                   <xed:output i18n="mir.select" />
                 </option>

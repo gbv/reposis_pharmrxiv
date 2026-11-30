@@ -10,7 +10,7 @@
   <xsl:param name="piwikID" select="'0'" />
 
   <xsl:template name="mir.navigation">
-    <div id="header_box" class="clearfix container">
+    <div id="header_box" class="container">
       <a
         id="project_logo_box"
         href="{mcri18n:translate('pharmrxiv.href.goToMainSite')}"
@@ -21,7 +21,7 @@
       </a>
       <div id="options_nav_box" class="mir-prop-nav">
         <nav>
-          <ul class="navbar-nav ml-auto flex-row flex-row-reverse">
+          <ul class="navbar-nav ms-auto flex-row flex-row-reverse">
             <xsl:call-template name="mir.languageMenu" />
             <xsl:call-template name="mir.loginMenu" />
           </ul>
@@ -42,15 +42,15 @@
           <button
             class="navbar-toggler"
             type="button"
-            data-toggle="collapse"
-            data-target="#mir-main-nav-collapse-box"
+            data-bs-toggle="collapse"
+            data-bs-target="#mir-main-nav-collapse-box"
             aria-controls="mir-main-nav-collapse-box"
             aria-expanded="false"
             aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
           <div id="mir-main-nav-collapse-box" class="collapse navbar-collapse mir-main-nav__entries">
-            <ul class="navbar-nav mr-auto mt-2 mt-lg-0">
+            <ul class="navbar-nav me-auto mt-2 mt-lg-0">
               <xsl:call-template name="project.generate_single_menu_entry">
                 <xsl:with-param name="menuID" select="'brand'" />
               </xsl:call-template>
@@ -62,12 +62,12 @@
           </div>
           <form
             action="{$WebApplicationBaseURL}servlets/solr/find"
-            class="bs-search form-inline searchfield_box"
+            class="bs-search d-flex searchfield_box"
             role="search">
             <input
               name="condQuery"
               placeholder="{mcri18n:translate('mir.navsearch.placeholder')}"
-              class="form-control mr-sm-2 search-query"
+              class="form-control me-sm-2 search-query"
               id="searchInput"
               type="text"
               aria-label="Search" />

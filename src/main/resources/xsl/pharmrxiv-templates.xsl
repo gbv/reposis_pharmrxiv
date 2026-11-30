@@ -8,7 +8,7 @@
     <form
       role="search"
       id="project-searchMainPage"
-      class="form-inline mt-3"
+      class="d-flex flex-wrap align-items-center mt-3"
       action="../servlets/solr/find"
     >
       <div class="input-group w-100">
@@ -18,11 +18,9 @@
           class="form-control search-query"
           id="project-searchInput"
           type="text" />
-        <div class="input-group-append">
-          <button type="submit" class="btn text-primary bg-white">
-            <i class="fas fa-search"></i>
-          </button>
-        </div>
+        <button type="submit" class="btn text-primary bg-white">
+          <i class="fas fa-search"></i>
+        </button>
       </div>
     </form>
   </xsl:template>
@@ -34,20 +32,20 @@
       class="form-horizontal needs-validation"
       action="../../servlets/MIRMailerWithFile?action=contact"
       enctype="multipart/form-data">
-      <div class="form-group">
-        <label for="inputMessage">
+      <div class="mir-form-group">
+        <label for="inputMessage" class="form-label">
           <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.message')" />
         </label>
         <textarea
           id="inputMessage"
           name="message"
-          class="form-control input-md"
+          class="form-control"
           rows="3"
           required="required">
         </textarea>
       </div>
-      <div class="form-group">
-        <label for="inputEmail">
+      <div class="mir-form-group">
+        <label for="inputEmail" class="form-label">
           <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.email')" />
         </label>
         <input
@@ -57,8 +55,8 @@
           class="form-control"
           required="required" />
       </div>
-      <div class="form-group">
-        <label for="inputName">
+      <div class="mir-form-group">
+        <label for="inputName" class="form-label">
           <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.name')" />
         </label>
         <input
@@ -67,9 +65,9 @@
           name="name"
           class="form-control" />
       </div>
-      <div class="form-row">
+      <div class="row">
         <div class="col-md">
-          <label for="captcha-input">
+          <label for="captcha-input" class="form-label">
             <xsl:value-of select="mcri18n:translate('pharmrxiv.contactForm.captcha')" />
           </label>
           <div class="d-flex align-items-center">
@@ -93,7 +91,7 @@
           </div>
         </div>
       </div>
-      <div class="form-row">
+      <div class="row">
         <div class="col-md mb-3">
           <input
             type="text"
