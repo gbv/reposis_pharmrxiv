@@ -13,7 +13,6 @@
     <div id="header_box" class="clearfix container">
       <a
         id="project_logo_box"
-        class="hidden-xs"
         href="{mcri18n:translate('pharmrxiv.href.goToMainSite')}"
         title="{mcri18n:translate('pharmrxiv.title.goToMainSite')}">
         <img
