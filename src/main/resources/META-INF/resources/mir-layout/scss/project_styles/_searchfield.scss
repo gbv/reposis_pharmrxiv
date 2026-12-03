@@ -31,7 +31,7 @@
   // show search field in menu not on home page
   .mir-start_page {
     .bs-search {
-      display: none;
+      display: none !important;
     }
   }
 

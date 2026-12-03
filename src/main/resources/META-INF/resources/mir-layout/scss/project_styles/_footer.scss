@@ -28,6 +28,10 @@
   }
   .flatmir-footer a {
     color: $primary;
+    &:hover,
+    &:focus {
+      color: $primary;
+    }
   }
   .flatmir-footer .internal_links .nav-link {
     padding: 8px 24px;

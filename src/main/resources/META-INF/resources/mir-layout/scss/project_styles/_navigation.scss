@@ -34,7 +34,7 @@
     }
     .navbar-nav {
     }
-    .nav-link {
+    .navbar-nav .nav-link {
       font-size: 1.125rem;
       border-left: 1px solid #fff;
       padding: 0.5rem 1rem;
@@ -45,7 +45,8 @@
       }
       &:hover,
       &:focus,
-      &:active {
+      &:active,
+      &.show {
         color: $pharmGreen !important;
         background-color: white;
       }
