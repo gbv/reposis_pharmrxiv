@@ -17,6 +17,22 @@ $h2-font-size: 2rem;
 $h3-font-size: 1.5rem;
 $h4-font-size: 1.2rem;
 
+// Border radius
+// -------------------------
+$border-radius: .25rem;
+$border-radius-sm: .2rem;
+$border-radius-lg: .3rem;
+
+// Grid containers
+// -------------------------
+$container-max-widths: (
+  sm: 540px,
+  md: 720px,
+  lg: 960px,
+  xl: 1140px,
+  xxl: 1140px
+);
+
 // Brand colors
 // -------------------------
 $fidBlue:         rgb(14, 118, 175);
@@ -64,9 +80,9 @@ $pagination-disabled-bg: lighten($brand-success, 15%);
 // Forms
 // -------------------------
 $input-color: $text-color;
+$input-placeholder-color: $gray;
 $progress-bg: $gray-lighter;
 $list-group-hover-bg: $gray-lighter;
 $breadcrumb-bg: $gray-lighter;
 $breadcrumb-active-color: $gray;
-$close-text-shadow: none;
 $table-border-color: $gray-lighter;

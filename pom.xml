@@ -6,10 +6,10 @@
   <parent>
     <groupId>de.gbv.reposis</groupId>
     <artifactId>reposis_mir_parent</artifactId>
-    <version>2023.06-SNAPSHOT</version>
+    <version>2025.12-SNAPSHOT</version>
   </parent>
   <artifactId>reposis_pharmrxiv</artifactId>
-  <version>2023.06-SNAPSHOT</version>
+  <version>2025.12-SNAPSHOT</version>
   <properties>
     <MCR.AppName>pharmrxiv</MCR.AppName>
   </properties>
@@ -38,19 +38,19 @@
     <dependency>
       <groupId>org.mycore</groupId>
       <artifactId>mir-mailer-with-file-plugin</artifactId>
-      <version>2023.06-SNAPSHOT</version>
+      <version>2025.12-SNAPSHOT</version>
       <scope>runtime</scope>
     </dependency>
     <dependency>
       <groupId>org.mycore.mir</groupId>
       <artifactId>mir-alias-plugin</artifactId>
-      <version>2023.06-SNAPSHOT</version>
+      <version>2025.12-SNAPSHOT</version>
       <scope>runtime</scope>
     </dependency>
     <dependency>
       <groupId>org.mycore.mir</groupId>
       <artifactId>mir-navigation-plugin</artifactId>
-      <version>2023.06-SNAPSHOT</version>
+      <version>2025.12-SNAPSHOT</version>
       <scope>runtime</scope>
     </dependency>
     <dependency>

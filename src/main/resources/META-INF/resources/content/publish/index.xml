@@ -32,21 +32,21 @@
           </p>
         </div>
       </div>
-      <div class="row form-group">
-        <label for="genre" class="col-sm-3 col-lg-2 control-label">
+      <div class="row mir-form-group">
+        <label for="genre" class="col-sm-3 col-lg-2 control-label form-label">
           <text i18n="component.mods.genre" />
         </label>
         <div class="col-sm-7 col-md-5 col-lg-4">
-          <select id="genre" class="form-control" name="genre" size="1">
+          <select id="genre" class="form-control form-select" name="genre" size="1">
           </select>
         </div>
       </div>
-      <div class="row form-group">
-        <label for="host" class="col-sm-3 col-lg-2 control-label">
+      <div class="row mir-form-group">
+        <label for="host" class="col-sm-3 col-lg-2 control-label form-label">
           <text i18n="mir.select.host" />
         </label>
         <div class="col-sm-7 col-md-5 col-lg-4">
-          <select id="host" class="form-control" name="host" size="1">
+          <select id="host" class="form-control form-select" name="host" size="1">
           </select>
         </div>
       </div>
@@ -60,9 +60,9 @@
           </p>
         </div>
       </div>
-      <div class="row form-group">
+      <div class="row mir-form-group">
         <div class="col-sm-3 col-lg-2 control-label">
-          <select name="type" class="form-control">
+          <select name="type" class="form-control form-select">
             <option title="empty" value="" selected="selected">Keine ID</option>
             <option value="doi">DOI</option>
             <option value="isbn">ISBN</option>
@@ -75,7 +75,7 @@
       </div>
 
       <!-- submit -->
-      <div class="row form-group mt-4">
+      <div class="row mir-form-group mt-4">
         <div class="col-lg-7 col-sm-12">
           <button type="submit" class="btn btn-primary">Weiter</button>
         </div>
@@ -113,21 +113,21 @@
         </div>
       </div>
 
-      <div class="row form-group">
-        <label for="genre" class="col-sm-3 col-lg-2 control-label">
+      <div class="row mir-form-group">
+        <label for="genre" class="col-sm-3 col-lg-2 control-label form-label">
           <text i18n="component.mods.genre" />
         </label>
         <div class="col-sm-7 col-md-5 col-lg-4">
-          <select id="genre" class="form-control" name="genre" size="1">
+          <select id="genre" class="form-control form-select" name="genre" size="1">
           </select>
         </div>
       </div>
-      <div class="row form-group">
-        <label for="host" class="col-sm-3 col-lg-2 control-label">
+      <div class="row mir-form-group">
+        <label for="host" class="col-sm-3 col-lg-2 control-label form-label">
           <text i18n="mir.select.host" />
         </label>
         <div class="col-sm-7 col-md-5 col-lg-4">
-          <select id="host" class="form-control" name="host" size="1">
+          <select id="host" class="form-control form-select" name="host" size="1">
           </select>
         </div>
       </div>
@@ -141,9 +141,9 @@
         </div>
       </div>
 
-      <div class="row form-group">
+      <div class="row mir-form-group">
         <div class="col-sm-3 col-lg-2 control-label">
-          <select name="type" class="form-control">
+          <select name="type" class="form-control form-select">
             <option title="empty" value="" selected="selected">No ID</option>
             <option value="doi">DOI</option>
             <option value="isbn">ISBN</option>
@@ -156,7 +156,7 @@
       </div>
 
       <!-- submit -->
-      <div class="row form-group mt-4">
+      <div class="row mir-form-group mt-4">
         <div class="col-lg-7 col-sm-12">
           <button type="submit" class="btn btn-primary">Next</button>
         </div>
