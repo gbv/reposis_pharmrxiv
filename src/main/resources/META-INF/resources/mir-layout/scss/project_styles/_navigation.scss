@@ -30,7 +30,7 @@
     }
     .navbar {
       padding: 0;
-      margin-left: -$container-padding-x;
+      margin-left: -$container-padding-x * .5;
     }
     .navbar-nav {
     }
